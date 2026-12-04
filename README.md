@@ -7,7 +7,6 @@ Dataset: [https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce/data?](htt
 - Olist_Notebook.ipynb is the code with its outputs
 - data/raw/ has the four raw files from the dataset the notebook uses
 - data/processed/ has the final table the notebook trains the model on
-- requirements.txt lists the libraries (pandas, NumPy, matplotlib, seaborn, scikit-learn).
 
 ## How to run
 
